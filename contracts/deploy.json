@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "JollofStoryf142",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
